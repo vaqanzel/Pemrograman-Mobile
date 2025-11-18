@@ -1,0 +1,39 @@
+import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import 'pages/simple_home_page.dart';
+import 'pages/login_page.dart';
+import 'data/data_provider.dart';
+
+void main() {
+  runApp(
+    ChangeNotifierProvider(
+      create: (context) => DataProvider(),
+      child: const MyApp(),
+    ),
+  );
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'MyDJ',
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: Colors.pinkAccent,
+          brightness: Brightness.light,
+        ),
+        useMaterial3: true,
+      ),
+      // Halaman pertama = login
+      home: const LoginPage(),
+      // Named routes agar bisa navigasi
+      routes: {
+        '/home': (context) => const SimpleHomePage(title: 'Jurnal Harian Guru'),
+        '/login': (context) => const LoginPage(),
+      },
+    );
+  }
+}
