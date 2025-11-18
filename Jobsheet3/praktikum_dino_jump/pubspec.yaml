@@ -1,5 +1,9 @@
 name: praktikum_dino_jump
+<<<<<<< HEAD
 description: Aplikasi Dino Jump.
+=======
+description: A sample command-line application with basic argument parsing.
+>>>>>>> 5bf4884ec7e0b7b0d38eb3c3566e5fb88ed38324
 version: 0.0.1
 # repository: https://github.com/my_org/my_repo
 
